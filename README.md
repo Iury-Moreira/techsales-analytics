@@ -83,6 +83,15 @@ O dashboard utiliza uma interface Dark Mode, com navegação entre páginas, fil
 - `images/` — Imagens do dashboard.
 - `docs/` — Apresentação do projeto em PDF.
 
+
+## 🗃️ Base de dados
+
+O projeto utiliza uma base de dados fictícia,
+simulando operações comerciais de uma empresa
+do segmento de tecnologia durante o ano de 2025.
+
+[Acessar base de dados](data/)
+
 ## 📥 Download do projeto
 
 Baixe o arquivo original e explore o dashboard
