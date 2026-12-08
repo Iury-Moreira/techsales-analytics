@@ -2,6 +2,7 @@
 # 📊 TechSales Analytics
 
 ![TechSales Analytics](images/capa.png)
+[![Acessar Dashboard](https://img.shields.io/badge/Acessar_Dashboard-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNGU1YjcwYzAtMWFkMi00NDdiLWEwMmYtN2I3MTZmNGU0MWRkIiwidCI6IjgzYmE0NWIzLTEwYWQtNDQ1Mi1hNDAxLTdiZmQwN2I3NDY4OCJ9)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-2563EB?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Concluído-22C55E?style=for-the-badge)
