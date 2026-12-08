@@ -84,6 +84,14 @@ O dashboard utiliza uma interface Dark Mode, com navegação entre páginas, fil
 - `docs/` — Apresentação do projeto em PDF.
 
 
+## 📄 Apresentação do projeto
+
+Confira a apresentação completa do TechSales Analytics,
+incluindo a capa profissional e os três painéis analíticos.
+
+[📥 Visualizar apresentação em PDF](docs/TechSales%20Analytics%20-%20Portfolio.pdf)
+
+
 ## 🗃️ Base de dados
 
 O projeto utiliza uma base de dados fictícia,
