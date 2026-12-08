@@ -1,2 +1,90 @@
-# techsales-analytics
-Projeto de Business Intelligence desenvolvido em Power BI para análise de vendas, metas comerciais e lucratividade de produtos.
+
+# 📊 TechSales Analytics
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-2563EB?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Concluído-22C55E?style=for-the-badge)
+
+## 📌 Sobre o projeto
+
+O TechSales Analytics é um projeto de Business Intelligence desenvolvido no Microsoft Power BI, com foco na análise de desempenho comercial, cumprimento de metas e lucratividade de produtos.
+
+O projeto utiliza dados fictícios de uma empresa do segmento de tecnologia, simulando um cenário empresarial durante o ano de 2025.
+
+## 🎯 Objetivos
+
+- Monitorar indicadores de desempenho comercial.
+- Analisar faturamento e lucratividade.
+- Avaliar o cumprimento de metas.
+- Identificar os produtos mais rentáveis.
+- Apoiar a tomada de decisões estratégicas.
+
+## 📈 Principais indicadores
+
+| Indicador | Resultado |
+|---|---:|
+| Faturamento total | R$ 10,55 milhões |
+| Lucro bruto | R$ 3,42 milhões |
+| Margem de lucro | 32,46% |
+| Total de vendas | 10 mil |
+| Ticket médio | R$ 1,05 mil |
+| Meta de faturamento | R$ 13,58 milhões |
+| Atingimento da meta | 77,67% |
+| Desvio da meta | -R$ 3,03 milhões |
+
+## 🖥️ Páginas do dashboard
+
+### 01 — Visão geral
+
+Painel executivo com os principais indicadores comerciais, análise de faturamento por categoria, vendedor e cidade, ranking de produtos e evolução mensal.
+
+### 02 — Metas e desempenho
+
+Análise do cumprimento das metas comerciais, desempenho individual dos vendedores e comparação entre faturamento realizado e planejado.
+
+### 03 — Produtos e lucratividade
+
+Análise dos produtos com maior faturamento e lucro bruto, margem de lucro por categoria e desempenho detalhado dos produtos.
+
+## 🛠️ Tecnologias e competências
+
+- Microsoft Power BI Desktop
+- Power BI Service
+- Linguagem DAX
+- Modelagem de dados
+- Business Intelligence
+- Análise de dados
+- Indicadores de desempenho (KPIs)
+- Formatação condicional
+- Segmentação de dados
+- Design de dashboards
+
+## 🔎 Principais insights
+
+- O faturamento atingiu 77,67% da meta estabelecida.
+- Nenhum dos oito vendedores atingiu 100% da meta.
+- Notebook foi o produto com maior faturamento e lucro bruto.
+- Desktop apresentou margem de lucro de 39,98%.
+- Mouse foi o produto com maior quantidade vendida.
+- Impressão e Redes estão entre as categorias com maior margem de lucro.
+
+## 🎨 Identidade visual
+
+O dashboard utiliza uma interface Dark Mode, com navegação entre páginas, filtros interativos e cores padronizadas para facilitar a interpretação dos indicadores.
+
+## 📂 Estrutura do projeto
+
+- `dashboard/` — Arquivo Power BI.
+- `data/` — Base de dados fictícia.
+- `images/` — Imagens do dashboard.
+- `docs/` — Apresentação do projeto em PDF.
+
+## 👨‍💻 Autor
+
+**Iury Luciano Moreira Souza Gonçalves**
+
+Projeto desenvolvido para estudo, aprimoramento profissional e portfólio, com auxílio de inteligência artificial.
+
+---
+
+Desenvolvido em 2026.
