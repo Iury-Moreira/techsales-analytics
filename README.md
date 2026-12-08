@@ -83,6 +83,13 @@ O dashboard utiliza uma interface Dark Mode, com navegação entre páginas, fil
 - `images/` — Imagens do dashboard.
 - `docs/` — Apresentação do projeto em PDF.
 
+## 📥 Download do projeto
+
+Baixe o arquivo original e explore o dashboard
+no Microsoft Power BI Desktop.
+
+[Baixar arquivo Power BI (.pbix)](dashboard/TechSales%20Analytics.pbix)
+
 ## 👨‍💻 Autor
 
 **Iury Luciano Moreira Souza Gonçalves**
