@@ -1,6 +1,7 @@
 
 # 📊 TechSales Analytics
 
+![TechSales Analytics](images/capa.png)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-2563EB?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Concluído-22C55E?style=for-the-badge)
@@ -37,14 +38,17 @@ O projeto utiliza dados fictícios de uma empresa do segmento de tecnologia, sim
 ### 01 — Visão geral
 
 Painel executivo com os principais indicadores comerciais, análise de faturamento por categoria, vendedor e cidade, ranking de produtos e evolução mensal.
+![Visão geral](images/visao-geral.png)
 
 ### 02 — Metas e desempenho
 
 Análise do cumprimento das metas comerciais, desempenho individual dos vendedores e comparação entre faturamento realizado e planejado.
+![Metas e desempenho](images/metas-desempenho.png)
 
 ### 03 — Produtos e lucratividade
 
 Análise dos produtos com maior faturamento e lucro bruto, margem de lucro por categoria e desempenho detalhado dos produtos.
+![Produtos e lucratividade](images/produtos-lucratividade.png)
 
 ## 🛠️ Tecnologias e competências
 
